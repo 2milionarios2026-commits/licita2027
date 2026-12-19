@@ -1,0 +1,11 @@
+{
+  "cnpj": "34162947000110",
+  "palavras_chave": [],
+  "excluir": [],
+  "ufs": [],
+  "modalidades": [4, 5, 6, 7, 8, 12],
+  "valor_min": null,
+  "valor_max": null,
+  "max_paginas_por_modalidade": 60,
+  "usar_cnae_automatico": true
+}
