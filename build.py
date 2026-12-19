@@ -105,6 +105,7 @@ def buscar_abertas(modalidades, max_pag):
 def filtrar(compras, cfg, palavras):
     excl = [norm(x) for x in cfg.get("excluir", [])]
     ufs = {u.upper() for u in cfg.get("ufs", [])}
+    cidades = {norm(x) for x in cfg.get("cidades", [])}
     vmin, vmax = cfg.get("valor_min"), cfg.get("valor_max")
     agora = datetime.now(BRT).replace(tzinfo=None)
     saida = []
@@ -118,6 +119,9 @@ def filtrar(compras, cfg, palavras):
             continue
         uf = ((c.get("unidadeOrgao") or {}).get("ufSigla") or "").upper()
         if ufs and uf not in ufs:
+            continue
+        mun = norm((c.get("unidadeOrgao") or {}).get("municipioNome") or "")
+        if cidades and mun not in cidades:
             continue
         val = c.get("valorTotalEstimado") or 0
         if vmin is not None and val and val < vmin:
