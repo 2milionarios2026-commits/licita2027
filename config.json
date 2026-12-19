@@ -1,10 +1,18 @@
 {
   "cnpj": "34162947000110",
-  "palavras_chave": [],
-  "excluir": [],
+"palavras_chave": [
+  "obra", "reforma", "construcao civil", "pavimentacao", "asfalto", "alvenaria",
+  "drenagem", "demolicao", "cobertura", "telhado", "calcada", "pintura",
+  "eletrica", "hidraulica", "reparo", "manutencao predial",
+  "limpeza", "capina", "rocada", "jardinagem", "zeladoria", "conservacao", "solda", "serralheria"
+],
+
+  "excluir": ["software", "medicamento", "locacao de veiculo"]
+
   "ufs": ["SP"],
   "cidades": ["Jundiaí", "Várzea Paulista", "Campo Limpo Paulista", "Louveira", "Vinhedo", "Itupeva", "Cabreúva", "Itatiba", "Jarinu"],
-  "modalidades": [4, 5, 6, 7, 8, 12],
+ "modalidades": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13],
+
   "valor_min": null,
   "valor_max": null,
   "max_paginas_por_modalidade": 60,
